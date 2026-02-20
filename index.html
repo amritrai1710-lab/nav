@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Navpreet 💖</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', cursive;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .container {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        max-width: 400px;
+        position: relative;
+    }
+
+    h1 {
+        color: #ff4d6d;
+    }
+
+    button {
+        padding: 10px 20px;
+        margin: 10px;
+        border: none;
+        border-radius: 20px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .yes-btn {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    .yes-btn:hover {
+        background-color: #e63950;
+    }
+
+    .no-btn {
+        background-color: #cccccc;
+    }
+
+    .flowers {
+        position: absolute;
+        font-size: 30px;
+        animation: float 6s infinite ease-in-out;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+        100% { transform: translateY(0px); }
+    }
+
+    .hidden {
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div id="question1">
+        <h1>Hi Navpreet 🌸</h1>
+        <p>Do you like talking to Amritpal? 💬💖</p>
+        <button class="yes-btn" onclick="nextQuestion()">Yes 💕</button>
+        <button class="no-btn" onclick="showNoMessage()">No</button>
+    </div>
+
+    <div id="question2" class="hidden">
+        <h1>That makes me really happy 🥰</h1>
+        <p>Would you like to go on a date with me? 🌹</p>
+        <button class="yes-btn" onclick="showFinal()">Yes, I’d love to 💖</button>
+        <button class="no-btn" onclick="showNoMessage()">Not right now</button>
+    </div>
+
+    <div id="finalMessage" class="hidden">
+        <h1>Yayyy!!! 🌸💞</h1>
+        <p>I can't wait to plan something special for us, Navpreet 🌹✨</p>
+    </div>
+
+    <div id="noMessage" class="hidden">
+        <h1>That's okay 💛</h1>
+        <p>No matter what, I respect your feelings, Navpreet 🌷</p>
+    </div>
+
+    <div class="flowers" style="top:10px; left:20px;">🌸</div>
+    <div class="flowers" style="bottom:10px; right:20px;">🌹</div>
+    <div class="flowers" style="top:50%; left:5px;">🌺</div>
+</div>
+
+<script>
+function nextQuestion() {
+    document.getElementById("question1").classList.add("hidden");
+    document.getElementById("question2").classList.remove("hidden");
+}
+
+function showFinal() {
+    document.getElementById("question2").classList.add("hidden");
+    document.getElementById("finalMessage").classList.remove("hidden");
+}
+
+function showNoMessage() {
+    document.getElementById("question1").classList.add("hidden");
+    document.getElementById("question2").classList.add("hidden");
+    document.getElementById("noMessage").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
